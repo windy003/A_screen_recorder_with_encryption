@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:gravity="center_horizontal">
+
+        <!-- 标题 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/activation_title"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFFFF"
+            android:layout_marginTop="48dp" />
+
+        <!-- 说明文字 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/activation_desc"
+            android:textSize="14sp"
+            android:textColor="#FFCCCCCC"
+            android:gravity="center"
+            android:layout_marginTop="12dp" />
+
+        <!-- 分割线 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#44FFFFFF"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Android ID 卡片 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FF16213E"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/your_android_id"
+                android:textSize="12sp"
+                android:textColor="#FFFFFFFF"
+                android:textAllCaps="true"
+                android:letterSpacing="0.08" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tv_android_id"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text=""
+                    android:textSize="15sp"
+                    android:textColor="#FFFFFFFF"
+                    android:fontFamily="monospace" />
+
+                <Button
+                    android:id="@+id/btn_copy_id"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:text="@string/copy"
+                    android:textSize="11dp"
+                    android:textColor="#FF1A1A2E"
+                    android:backgroundTint="#FFFFFFFF"
+                    android:layout_marginStart="12dp"
+                    android:paddingHorizontal="12dp"
+                    style="@style/Widget.MaterialComponents.Button" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 激活码输入区域标签 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/activation_code_hint"
+            android:textSize="12sp"
+            android:textColor="#FFFFFFFF"
+            android:textAllCaps="true"
+            android:letterSpacing="0.08"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 激活码输入框 -->
+        <EditText
+            android:id="@+id/et_activation_code"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:inputType="textCapCharacters|textNoSuggestions"
+            android:fontFamily="monospace"
+            android:maxLength="19"
+            android:textSize="20sp"
+            android:textColor="#FFFFFFFF"
+            android:textColorHint="#88FFFFFF"
+            android:hint="XXXX-XXXX-XXXX-XXXX"
+            android:background="#FF16213E"
+            android:paddingHorizontal="16dp"
+            android:gravity="center"
+            android:letterSpacing="0.15" />
+
+        <!-- 输入框底部强调线 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#FFFFFFFF" />
+
+        <!-- 激活按钮 -->
+        <Button
+            android:id="@+id/btn_activate"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/activate"
+            android:textSize="17sp"
+            android:textColor="#FF1A1A2E"
+            android:backgroundTint="#FFFFFFFF"
+            android:layout_marginTop="32dp"
+            style="@style/Widget.MaterialComponents.Button" />
+
+    </LinearLayout>
+
+</ScrollView>
