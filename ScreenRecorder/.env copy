@@ -1,0 +1,4 @@
+KEYSTORE_FILE=D:/files/myNetdisk/my-release-key.jks
+KEYSTORE_PASSWORD=123
+KEY_ALIAS=c123
+KEY_PASSWORD=c123
